@@ -8,6 +8,10 @@ The project analyses sales performance, customer behaviour, customer retention, 
 
 The goal was to transform raw e-commerce data into an interactive business intelligence dashboard using SQL and Power BI.
 
+### Dashboard Preview
+
+![Olist Executive Overview](REPORTS/Dashboard%20Screenshots/01_Executive_Overview.png)
+
 ## Tools & Technologies
 
 - **MySQL:** Database creation, data importing, data validation, SQL queries, and business analysis.
