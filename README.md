@@ -12,6 +12,26 @@ The goal was to transform raw e-commerce data into an interactive business intel
 
 ![Olist Executive Overview](REPORTS/Dashboard%20Screenshots/01_Executive_Overview.png)
 
+## Dashboard Pages
+
+### 1. Executive Overview
+![Executive Overview](REPORTS/Dashboard%20Screenshots/01_Executive_Overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](REPORTS/Dashboard%20Screenshots/02_Sales_Analysis.png)
+
+### 3. Customer Analysis
+![Customer Analysis](REPORTS/Dashboard%20Screenshots/03_Customer_Analysis.png)
+
+### 4. Customer Retention Analysis
+![Customer Retention](REPORTS/Dashboard%20Screenshots/04_Customer_Retention.png)
+
+### 5. Geographic Analysis
+![Geographic Analysis](REPORTS/Dashboard%20Screenshots/05_Geographic_Analysis.png)
+
+### 6. Delivery & Logistics Analysis
+![Delivery & Logistics](REPORTS/Dashboard%20Screenshots/06_Delivery_Logistics.png)
+
 ## Tools & Technologies
 
 - **MySQL:** Database creation, data importing, data validation, SQL queries, and business analysis.
