@@ -14,9 +14,6 @@ The goal was to transform raw e-commerce data into an interactive business intel
 
 ## Dashboard Pages
 
-### 1. Executive Overview
-![Executive Overview](REPORTS/Dashboard%20Screenshots/01_Executive_Overview.png)
-
 ### 2. Sales Analysis
 ![Sales Analysis](REPORTS/Dashboard%20Screenshots/02_Sales_Analysis.png)
 
