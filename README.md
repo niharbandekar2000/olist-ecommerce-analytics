@@ -52,7 +52,11 @@ The dataset contains information about:
 - Geolocation
 - Product category translations
 
-The raw and processed datasets are not included in this repository. Refer to the original dataset source to obtain the files.
+**Original Dataset Source:** [Brazilian E-Commerce Public Dataset by Olist – Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+**Dataset Provider:** Olist
+
+The raw dataset files are not included in this repository. Please download them from the original source.
 
 ## Project Workflow
 
